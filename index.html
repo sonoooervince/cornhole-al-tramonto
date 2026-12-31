@@ -5,19 +5,19 @@
 <meta name="description" content="Gioco di cornhole in 3D: scegli mira, potenza e parabola e metti il sacchetto in buca. Partite veloci, in due e carriera. Gratis, dal telefono.">
 <meta property="og:title" content="Cornhole al tramonto"><meta property="og:description" content="Gioco di cornhole in 3D: scegli mira, potenza e parabola e metti il sacchetto in buca. Partite veloci, in due e carriera. Gratis, dal telefono."><meta property="og:type" content="website"><meta property="og:image" content="https://cornhole-al-tramonto.vercel.app/copertina.jpg"><meta property="og:url" content="https://cornhole-al-tramonto.vercel.app/"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://cornhole-al-tramonto.vercel.app/">
 <meta name="theme-color" content="#20242c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cornhole"><meta name="apple-mobile-web-app-status-bar-style" content="black">
-<link rel="preload" href="v/f79e28015c/lib/three.min.js" as="script"><link rel="preload" href="v/f79e28015c/js/gioco.js" as="script"><link rel="preload" href="v/f79e28015c/img/c_cortile.webp" as="image"><link rel="preload" href="v/f79e28015c/font/barlow-condensed-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="v/77b3960687/lib/three.min.js" as="script"><link rel="preload" href="v/77b3960687/js/gioco.js" as="script"><link rel="preload" href="v/77b3960687/img/c_cortile.webp" as="image"><link rel="preload" href="v/77b3960687/font/barlow-condensed-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone/192.png"><link rel="apple-touch-icon" href="icone/180.png">
 <style>
-@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(v/f79e28015c/font/barlow-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
-@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(v/f79e28015c/font/barlow-latin-ext-400.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
-@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(v/f79e28015c/font/barlow-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
-@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(v/f79e28015c/font/barlow-latin-ext-500.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
-@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(v/f79e28015c/font/barlow-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
-@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(v/f79e28015c/font/barlow-latin-ext-600.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
-@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(v/f79e28015c/font/barlow-condensed-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
-@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(v/f79e28015c/font/barlow-condensed-latin-ext-600.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
-@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(v/f79e28015c/font/barlow-condensed-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
-@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(v/f79e28015c/font/barlow-condensed-latin-ext-700.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(v/77b3960687/font/barlow-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(v/77b3960687/font/barlow-latin-ext-400.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(v/77b3960687/font/barlow-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(v/77b3960687/font/barlow-latin-ext-500.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(v/77b3960687/font/barlow-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(v/77b3960687/font/barlow-latin-ext-600.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(v/77b3960687/font/barlow-condensed-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(v/77b3960687/font/barlow-condensed-latin-ext-600.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(v/77b3960687/font/barlow-condensed-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(v/77b3960687/font/barlow-condensed-latin-ext-700.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
 </style>
 <style>
 :root{color-scheme:light;--ink:#1a1c24;--dim:#5a5d68;--bg:#fff;--soft:#f1efeb;--line:#dcd8d0;--red:#c8202f;--blue:#1f4fb0;--wood:#e9c68f}
@@ -164,11 +164,13 @@ input[type=text]{width:100%;border:2px solid var(--line);border-radius:8px;paddi
 @keyframes resta{99%{visibility:visible}100%{visibility:hidden}}
 @media (min-width:900px){#bug{width:330px}#bug .tm,#bug .tm:last-child{height:44px}#bug .tm .n{line-height:44px;font-size:32px;width:52px}#bug .tm span{font-size:24px}#hint{top:26px}body.conob #hint{top:26px}#toast,body.conob #toast{top:62px}}
 </style>
-<div id="car"><img id="carF" src="v/f79e28015c/img/c_cortile.webp" alt=""><div><section><h1 id="carT">Cornhole</h1><p id="carS" role="status">Carico la grafica</p><p id="carD">Tavola a 27 piedi, foro da 6 pollici, quattro sacchetti a testa.</p>
+<div id="car"><img id="carF" src="v/77b3960687/img/c_cortile.webp" alt=""><div><section><h1 id="carT">Cornhole</h1><p id="carS" role="status">Carico la grafica</p><p id="carD">Tavola a 27 piedi, foro da 6 pollici, quattro sacchetti a testa.</p>
  <div id="carR"><div id="carBar" role="progressbar" aria-label="Caricamento" aria-valuemin="0" aria-valuemax="100"><i id="carB"></i></div><span id="carP">0%</span></div><div id="carN"></div></section></div></div>
 
-<script src="v/f79e28015c/lib/three.min.js"></script>
+<script>try{const v=localStorage.getItem('cornhole-versione');if(v?v!=='77b3960687':localStorage.getItem('cornhole-set')){window.nuovaV=1;carS.textContent='Aggiorno alla nuova versione';carD.textContent='È uscita una versione più recente del gioco: la carico adesso, i tuoi progressi restano.'}}catch(e){}</script>
+<script src="v/77b3960687/lib/three.min.js"></script>
 <script>carB.style.width=carP.textContent='12%'</script>
-<script src="v/f79e28015c/js/gioco.js"></script>
+<script src="v/77b3960687/js/gioco.js"></script>
+<script>try{localStorage.setItem('cornhole-versione','77b3960687')}catch(e){}</script>
 <script>if('serviceWorker'in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
 </body></html>
