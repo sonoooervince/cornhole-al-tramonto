@@ -5,4 +5,5 @@ Modelli degli atleti: dati base di MakeHuman, CC0.
 Grafica 3D: three.js r160, licenza MIT, Copyright 2010-2023 three.js authors.
 Caratteri: Barlow e Barlow Condensed, SIL Open Font License 1.1 (testo nella cartella font).
 
-Giocatori, gare e sponsor sono inventati. Il gioco non raccoglie dati: carriera e impostazioni restano sul dispositivo di chi gioca.
+Giocatori, gare e sponsor sono inventati. Senza accesso, carriera e impostazioni restano sul dispositivo. Con l'accesso Google si salvano online: vedi privacy.html.
+Accesso e salvataggio: supabase-js, licenza MIT, Copyright Supabase.
