@@ -1,4 +1,4 @@
-const V='cornhole-f1e0d3c990',B='/v/f1e0d3c990/';
+const V='cornhole-5962066aba',B='/v/5962066aba/';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 /* i file del gioco non cambiano mai nome per nome: si tengono. La pagina si chiede sempre alla rete, e senza rete si usa l'ultima */
